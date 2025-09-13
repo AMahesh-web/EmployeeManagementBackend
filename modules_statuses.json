@@ -1,0 +1,6 @@
+{
+    "UserManagement": true,
+    "EmployeeManagement": true,
+    "LeaveManagement": true,
+    "ApproveManagement": true
+}
